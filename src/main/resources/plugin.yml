@@ -1,0 +1,51 @@
+name: Reclaim
+version: ${version}
+main: me.cjx.deathchest.DeathChestPlugin
+api-version: "1.26"
+author: CJX
+description: Stores player drops and experience in protected lost vaults.
+depend: [CJXCore]
+
+commands:
+  reclaim:
+    description: Reclaim lost vault commands.
+    usage: /reclaim <locate|compass|list|tp|extend|recover|remove>
+    aliases: [deathchest, dcxp]
+
+permissions:
+  reclaim.use:
+    description: Allows players to create and use lost vaults.
+    default: true
+  reclaim.command.locate:
+    description: Allows players to locate their latest lost vault.
+    default: true
+  reclaim.command.compass:
+    description: Allows players to receive a replacement Compass of Return.
+    default: true
+  reclaim.command.teleport:
+    description: Allows players to teleport to their latest lost vault.
+    default: true
+  reclaim.command.extend:
+    description: Allows players to buy extra lost vault expiry time.
+    default: true
+  reclaim.command.recover:
+    description: Allows players to recover an expired active lost vault.
+    default: true
+  reclaim.admin:
+    description: Allows managing all lost vaults.
+    default: op
+  deathchest.use:
+    description: Legacy alias allowing players to create and use lost vaults.
+    default: true
+  deathchest.command.locate:
+    description: Legacy alias allowing players to locate their latest lost vault.
+    default: true
+  deathchest.command.compass:
+    description: Legacy alias allowing players to receive a replacement Compass of Return.
+    default: true
+  deathchest.admin:
+    description: Legacy alias allowing managing all lost vaults.
+    default: op
+  deathchestxp.admin:
+    description: Legacy alias for managing all lost vaults.
+    default: op

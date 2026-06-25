@@ -1,0 +1,17 @@
+search-radius: 6
+allow-multiple-death-chests-per-player: false
+chest-title: "Lost Vault"
+cookie-name: "Cookie of Lost Knowledge"
+compass-name: "Compass of Return"
+auto-cleanup-days: 7
+admin-can-open: true
+marker-enabled: true
+marker-height: 1.35
+actionbar-tracker-enabled: true
+economy:
+  replacement-compass-cost: 25.00
+  teleport-cost: 100.00
+  extend-expiry-cost-per-day: 50.00
+  recover-expired-cost: 500.00
+  default-extend-days: 1
+  default-recover-days: 1
